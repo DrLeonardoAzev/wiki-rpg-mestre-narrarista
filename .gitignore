@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+Thumbs.db
+wrangler.jsonc
+99 - Livros/
